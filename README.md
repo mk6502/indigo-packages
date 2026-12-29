@@ -2,7 +2,9 @@
 
 The `[indigo]` pacman repository for Indigo, Mike's Arch-based distribution.
 This repository holds no source: only built, signed packages, as assets of the
-[`x86_64` release](https://github.com/mk6502/indigo-packages/releases/tag/x86_64).
+[`x86_64`](https://github.com/mk6502/indigo-packages/releases/tag/x86_64) (PCs) and
+[`aarch64`](https://github.com/mk6502/indigo-packages/releases/tag/aarch64) (Apple silicon
+Macs) releases.
 They are built and uploaded by `distro/scripts/publish.sh` in the (private)
 os-desktop repository.
 
